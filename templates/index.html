@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Loan Prediction</title>
+</head>
+
+<body>
+
+<h1>Loan Prediction System</h1>
+
+<form action="/predict" method="POST">
+
+    <p>Income</p>
+    <input type="number" name="income" step="any" required>
+
+    <p>Age</p>
+    <input type="number" name="age" required>
+
+    <p>Credit Score</p>
+    <input type="number" name="credit_score" required>
+
+    <p>Loan Amount</p>
+    <input type="number" name="loan_amount" step="any" required>
+
+    <br><br>
+
+    <button type="submit">Predict</button>
+
+</form>
+
+{% if prediction_text %}
+    <h2>{{ prediction_text }}</h2>
+{% endif %}
+
+</body>
+</html>
